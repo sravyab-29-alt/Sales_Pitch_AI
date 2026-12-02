@@ -1,52 +1,69 @@
 # Sales Pitch AI
 
-## Project Description
-Sales Pitch AI is an AI-powered web application that automatically generates attractive and professional sales pitches for different products using Artificial Intelligence.
+## An Intelligent AI-Powered Personalized Sales Pitch Generator
 
-## Features
-- Enter product name
-- Enter product description
-- Select target audience
-- Choose pitch tone
-- Generate sales pitches using AI
-- Copy generated sales pitch
-- Attractive and user-friendly interface
-- Error handling
+### About the Project
+Sales Pitch AI is a web-based application designed to help users create professional, personalized, and persuasive sales pitches. It aims to make sales communication easier and save time.
 
-## Technologies Used
+### Objectives
+- Generate personalized sales pitches.
+- Create professional and persuasive content.
+- Target different types of audiences.
+- Make sales communication easier and faster.
+
+### Technologies Used
 - Python
 - Flask
 - HTML
 - CSS
-- Ollama
-- Llama 3.2
-- Markdown
+- JavaScript
 
-## Installation
-
-1. Install Python.
-2. Install Ollama.
-3. Download the Llama 3.2 model.
-4. Install required Python packages:
-
-```bash
-pip install flask requests markdown
+### Project Structure
+```text
+Sales_Pitch_AI/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── templates/
+│   ├── index.html
+│   └── result.html
+│
+└── static/
+    └── css/
+        └── style.css
 ```
 
-## How to Run
+### How to Run the Project
 
-1. Open the project folder in VS Code.
-2. Activate the virtual environment.
-3. Start Ollama.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sravyab-29-alt/Sales_Pitch_AI.git
+   ```
+
+2. Open the project folder:
+   ```bash
+   cd Sales_Pitch_AI
+   ```
+
+3. Install the required packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
 4. Run the application:
+   ```bash
+   python app.py
+   ```
 
-```bash
-python app.py
-```
+5. Open your browser and visit:
+   ```text
+   http://127.0.0.1:5000
+   ```
 
-5. Open the browser and visit:
+### Conclusion
+Sales Pitch AI aims to simplify the process of creating effective sales pitches through an easy-to-use web application.
 
-`http://127.0.0.1:5000`
-
-## Conclusion
-Sales Pitch AI makes sales pitch creation easier and faster by using Artificial Intelligence. It helps users generate persuasive product descriptions based on their selected audience and tone.
+### Author
+Sravya Budigi
