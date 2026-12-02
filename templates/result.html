@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Sales Pitch</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <section class="hero">
+        <h1>Your Generated Sales Pitch</h1>
+
+        <div class="pitch-box">
+            {{ pitch | safe }}
+        </div>
+
+        <button onclick="navigator.clipboard.writeText({{ pitch | tojson }})">
+            Copy Pitch
+        </button>
+
+        <a href="/">Go Back</a>
+    </section>
+
+</body>
+</html>

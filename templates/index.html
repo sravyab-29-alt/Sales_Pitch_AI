@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Pitch AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        Sales Pitch AI
+    </nav>
+
+    <section class="hero">
+
+        <h1>Welcome to Sales Pitch AI</h1>
+
+        <p>Create your own professional sales pitch easily.</p>
+
+        <form action="/generate" method="POST">
+
+            <input type="text" name="product"
+            placeholder="Enter Product Name" required>
+
+            <textarea name="description"
+            placeholder="Describe your Product" required></textarea>
+
+            <input type="text" name="audience"
+            placeholder="Enter Target Audience" required>
+
+            <select name="tone" required>
+                <option value="">Select Pitch Tone</option>
+                <option value="Professional">Professional</option>
+                <option value="Friendly">Friendly</option>
+                <option value="Persuasive">Persuasive</option>
+                <option value="Creative">Creative</option>
+            </select>
+
+            <button type="submit">Generate Sales Pitch</button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
